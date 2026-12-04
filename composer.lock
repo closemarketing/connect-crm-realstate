@@ -8,16 +8,16 @@
     "packages": [
         {
             "name": "select2/select2",
-            "version": "4.1.0",
+            "version": "4.2.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/select2/select2.git",
-                "reference": "13bad6eb9b212e8566dc467fb8b20c6d72f4bfa3"
+                "reference": "7c570ded43cf88b83263434c57dc009cb876f2e0"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/select2/select2/zipball/13bad6eb9b212e8566dc467fb8b20c6d72f4bfa3",
-                "reference": "13bad6eb9b212e8566dc467fb8b20c6d72f4bfa3",
+                "url": "https://api.github.com/repos/select2/select2/zipball/7c570ded43cf88b83263434c57dc009cb876f2e0",
+                "reference": "7c570ded43cf88b83263434c57dc009cb876f2e0",
                 "shasum": ""
             },
             "type": "component",
@@ -44,7 +44,7 @@
             "homepage": "https://select2.org/",
             "support": {
                 "issues": "https://github.com/select2/select2/issues",
-                "source": "https://github.com/select2/select2/tree/4.1.0"
+                "source": "https://github.com/select2/select2/tree/4.2.0"
             },
             "funding": [
                 {
@@ -56,7 +56,7 @@
                     "type": "open_collective"
                 }
             ],
-            "time": "2026-05-26T20:03:12+00:00"
+            "time": "2026-11-23T22:21:07+00:00"
         }
     ],
     "packages-dev": [
